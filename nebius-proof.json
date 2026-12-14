@@ -1,0 +1,10 @@
+{
+  "verifiedAt": "2026-12-14T13:42:09.062Z",
+  "provider": "Nebius Token Factory",
+  "status": "completed",
+  "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+  "latencyMs": 3739,
+  "totalTokens": 971,
+  "proposedFindings": 1,
+  "source": "https://www.iana.org/about"
+}

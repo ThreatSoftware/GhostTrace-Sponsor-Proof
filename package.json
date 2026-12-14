@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "demo:luxor": "bun run run-luxor.ts",
+    "demo:nebius": "bun run run-nebius.ts"
+  },
+  "dependencies": {
+    "@luxorai/sandbox": "^1.12.0",
+    "zod": "^4.6.7"
+  }
+}

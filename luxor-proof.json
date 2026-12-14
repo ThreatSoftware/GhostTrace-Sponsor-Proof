@@ -1,0 +1,9 @@
+{
+  "verifiedAt": "2026-12-14T13:41:51.174Z",
+  "provider": "Luxor Sandbox",
+  "sdk": "@luxorai/sandbox",
+  "task": "Decode and verify a synthetic evidence document",
+  "title": "Partnership statement",
+  "output": "Northstar Research Group and Harbor Civic Lab opened the joint grant program on 2026-03-01.",
+  "latencyMs": 1105
+}
